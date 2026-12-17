@@ -1,0 +1,104 @@
+{
+  "source": "code-archive",
+  "archive": "pixel-art-skill-tree-game.zip",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "React 19 + Vite 7 + Tailwind CSS 4 single-page game",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None; the complete source is running in the preview."
+    },
+    {
+      "capability": "schema",
+      "source": "No database schema detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "records",
+      "source": "Game progress and mute preference use browser localStorage",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "None; progress survives reload and confirmed reset clears it."
+    },
+    {
+      "capability": "auth identities",
+      "source": "No authentication detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "authorization",
+      "source": "No authorization rules detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "All graphics and audio are generated in code; no external media files detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "external providers",
+      "source": "No external providers detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "public endpoints",
+      "source": "No server endpoints detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "callbacks",
+      "source": "No external callbacks detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "webhooks",
+      "source": "No webhooks detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "schedules",
+      "source": "No scheduled jobs detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "secrets",
+      "source": "No environment variables or secrets detected",
+      "outcome": "not_required",
+      "status": "not_applicable",
+      "next_action": "None."
+    },
+    {
+      "capability": "cutover",
+      "source": "Uploaded archive has no live runtime connection",
+      "outcome": "run_in_lovable",
+      "status": "verified",
+      "next_action": "None; the imported app is running in the Lovable preview."
+    },
+    {
+      "capability": "verification",
+      "source": "Not yet run",
+      "outcome": "verify",
+      "status": "verified",
+      "next_action": "None; compilation and browser gameplay checks pass without errors."
+    }
+  ]
+}

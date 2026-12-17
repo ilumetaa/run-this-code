@@ -1,0 +1,670 @@
+
+/* Self-hosted graded pixel-serif typography. */
+@font-face {
+  font-family: "Redaction 70";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("/fonts/redaction-70-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Redaction 50";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("/fonts/redaction-50-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Redaction 35";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("/fonts/redaction-35-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Redaction 35";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("/fonts/redaction-35-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Redaction 35";
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url("/fonts/redaction-35-latin-400-italic.woff2") format("woff2");
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #161f26;
+    color: #fcf5e3;
+    font-family: "Redaction 35", Georgia, "Times New Roman", serif;
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+    font-kerning: normal;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-display {
+  font-family: "Redaction 70", "Redaction 50", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+}
+
+.font-pixel {
+  font-family: "Redaction 50", "Redaction 35", Georgia, serif;
+  font-weight: 700;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0.015em;
+}
+
+.font-pixel-ui {
+  font-family: "Redaction 35", Georgia, serif;
+  font-weight: 700;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.font-pixel-body {
+  font-family: "Redaction 35", Georgia, serif;
+  font-weight: 400;
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0.01em;
+}
+
+/* Sculpted 3D sunlit-gold-to-bronze extruded pixel title */
+.pixel-title-gold {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+
+.pixel-title-gold-face {
+  position: relative;
+  z-index: 1;
+  display: block;
+  background-image: linear-gradient(
+    180deg,
+    #fffde6 0%,
+    #fffde6 26%,
+    #ffe878 26%,
+    #ffe878 54%,
+    #f0ae22 54%,
+    #f0ae22 76%,
+    #cf8211 76%,
+    #cf8211 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.pixel-title-gold::before {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  padding: inherit;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  color: #8f4f0b;
+  -webkit-text-fill-color: #8f4f0b;
+  text-shadow:
+    0 -2px 0 #0e0b14,
+    2px 0 0 #0e0b14,
+    -2px 0 0 #0e0b14,
+    2px -2px 0 #0e0b14,
+    -2px -2px 0 #0e0b14,
+    0 2px 0 #9e590d,
+    0 4px 0 #6e3908,
+    0 6px 0 #472204,
+    2px 3px 0 #0e0b14,
+    -2px 3px 0 #0e0b14,
+    2px 6px 0 #0e0b14,
+    -2px 6px 0 #0e0b14,
+    0 8px 0 #0e0b14,
+    0 11px 0 rgba(5, 7, 12, 0.58);
+}
+
+.pixel-balance-text {
+  color: #fff8d4;
+  text-shadow:
+    0 2px 0 #613808,
+    0 3px 0 #0e0b14,
+    1px 0 0 #0e0b14,
+    -1px 0 0 #0e0b14,
+    0 -1px 0 #0e0b14;
+}
+
+.pixelated {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@layer components {
+  /* Hero top-center emerald-velvet & burnished-gold Treasury bar */
+  .ui-treasury {
+    position: relative;
+    background-color: #102424;
+    background-image:
+      linear-gradient(180deg, #193834 0%, #102424 58%, #0b181b 100%),
+      radial-gradient(rgba(255, 240, 178, 0.04) 1px, transparent 0);
+    background-size: 100% 100%, 6px 6px;
+    box-shadow:
+      inset 0 2px 0 0 #f7d060,
+      inset 2px 0 0 0 #c48d29,
+      inset -2px 0 0 0 #8f6015,
+      inset 0 -2px 0 0 #59360a,
+      inset 0 4px 0 0 #0e0b14,
+      inset 4px 0 0 0 #0e0b14,
+      inset -4px 0 0 0 #0e0b14,
+      inset 0 -4px 0 0 #0e0b14,
+      inset 0 6px 0 0 #26544a,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 7px 0 0 rgba(5, 7, 12, 0.64),
+      0 8px 24px rgba(245, 200, 72, 0.14);
+  }
+
+  /* Sunken brass-trimmed coin socket inside the Treasury bar */
+  .ui-coin-well {
+    background-color: #091315;
+    box-shadow:
+      inset 0 2px 0 0 #04080a,
+      inset 0 -1px 0 0 #3d2c12,
+      0 0 0 2px #9c6e22,
+      0 0 0 4px #0e0b14;
+  }
+
+  /* Cohesive warm sanctuary-slate panel with sleek antique-brass bevel (drawer & tooltips) */
+  .ui-panel {
+    position: relative;
+    background-color: #152028;
+    background-image:
+      linear-gradient(180deg, #1c2b35 0%, #141f27 50%, #10181f 100%),
+      radial-gradient(rgba(255, 244, 204, 0.025) 1px, transparent 0);
+    background-size: 100% 100%, 6px 6px;
+    box-shadow:
+      inset 0 2px 0 0 #c9a049,
+      inset 2px 0 0 0 #8f6d29,
+      inset -2px 0 0 0 #694c19,
+      inset 0 -2px 0 0 #45300e,
+      inset 0 4px 0 0 #0e0b14,
+      inset 4px 0 0 0 #0e0b14,
+      inset -4px 0 0 0 #0e0b14,
+      inset 0 -4px 0 0 #0e0b14,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 10px 0 0 rgba(5, 7, 12, 0.66),
+      0 14px 30px rgba(0, 0, 0, 0.42);
+  }
+
+  /* Unified bottom-right utility dock tray */
+  .ui-dock {
+    position: relative;
+    background-color: #121c23;
+    box-shadow:
+      inset 0 2px 0 0 #9c7a36,
+      inset 2px 0 0 0 #6e521e,
+      inset -2px 0 0 0 #523b13,
+      inset 0 -2px 0 0 #38260b,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 6px 0 0 rgba(5, 7, 12, 0.62);
+  }
+
+  .ui-dock-btn {
+    position: relative;
+    background-color: #1a2832;
+    color: #fcf5e3;
+    cursor: pointer;
+    transition: background-color 110ms ease, filter 110ms ease, transform 80ms ease;
+    box-shadow:
+      inset 0 2px 0 0 #2e4352,
+      inset 0 -2px 0 0 #0e161c;
+  }
+
+  .ui-dock-btn:hover {
+    background-color: #263a47;
+    box-shadow:
+      inset 0 2px 0 0 #e6bd60,
+      inset 0 -2px 0 0 #142029;
+  }
+
+  .ui-dock-btn:active {
+    background-color: #121c24;
+    transform: translateY(1px);
+    box-shadow: inset 0 2px 0 0 #090e13;
+  }
+
+  .ui-dock-btn-alert {
+    background-color: #2d291a;
+    box-shadow:
+      inset 0 2px 0 0 #ffe35c,
+      inset 0 -2px 0 0 #7a4b0b,
+      0 0 12px rgba(255, 224, 92, 0.28);
+  }
+
+  /* Recessed dark progress gauge */
+  .ui-bar-track {
+    background-color: #090f14;
+    box-shadow: inset 0 1px 0 0 #040709, inset 0 -1px 0 0 #263742;
+    overflow: hidden;
+  }
+
+  .ui-bar-fill {
+    height: 100%;
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.45);
+  }
+
+  /* Recessed stat readout well inside tooltips */
+  .ui-well {
+    background-color: #0c1319;
+    box-shadow:
+      inset 0 2px 0 0 #060a0d,
+      inset 0 -1px 0 0 #263642,
+      0 0 0 1.5px #0e0b14;
+  }
+
+  /* Tactile warm-slate & brass keycap button */
+  .ui-btn {
+    position: relative;
+    background-color: #1d2c36;
+    background-image: linear-gradient(180deg, #273b48 0%, #1a2832 100%);
+    color: #fcf5e3;
+    cursor: pointer;
+    transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1), filter 120ms ease, box-shadow 120ms ease;
+    box-shadow:
+      inset 0 2px 0 0 #c9a049,
+      inset 2px 0 0 0 #8c6a27,
+      inset -2px 0 0 0 #5e4416,
+      inset 0 -3px 0 0 #0e171d,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 6px 0 0 rgba(5, 7, 12, 0.6);
+  }
+
+  .ui-btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+    box-shadow:
+      inset 0 2px 0 0 #f7d060,
+      inset 2px 0 0 0 #b8872d,
+      inset -2px 0 0 0 #7a5418,
+      inset 0 -3px 0 0 #0e171d,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 7px 0 0 rgba(5, 7, 12, 0.6);
+  }
+
+  .ui-btn:active {
+    transform: translateY(2px);
+    box-shadow:
+      inset 0 3px 0 0 #0e161c,
+      inset 0 -1px 0 0 #6e511c,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 3px 0 0 rgba(5, 7, 12, 0.5);
+  }
+
+  .ui-btn-active {
+    background-image: linear-gradient(180deg, #1b3b36 0%, #112626 100%);
+    box-shadow:
+      inset 0 2px 0 0 #ffe35c,
+      inset 2px 0 0 0 #d49828,
+      inset -2px 0 0 0 #8f5e12,
+      inset 0 -3px 0 0 #091415,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 6px 0 0 rgba(5, 7, 12, 0.6),
+      0 0 14px rgba(255, 224, 92, 0.22);
+  }
+
+  /* Bright warm sunlit-gold button (Buy All & active CTAs) */
+  .ui-btn-gold {
+    position: relative;
+    background-color: #eb9f17;
+    background-image: linear-gradient(180deg, #ffe261 0%, #eb9f17 62%, #c9750c 100%);
+    color: #1c1004;
+    cursor: pointer;
+    text-shadow: 0 1px 0 rgba(255, 248, 200, 0.74);
+    transition: transform 90ms cubic-bezier(0.22, 1, 0.36, 1), filter 120ms ease;
+    box-shadow:
+      inset 0 2px 0 0 #fff9cc,
+      inset 2px 0 0 0 #ffe35c,
+      inset -2px 0 0 0 #ad5b0c,
+      inset 0 -3px 0 0 #6e3406,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 6px 0 0 rgba(5, 7, 12, 0.6),
+      0 0 14px rgba(255, 212, 71, 0.2);
+  }
+
+  .ui-btn-gold:hover {
+    filter: brightness(1.07);
+    transform: translateY(-1px);
+  }
+
+  .ui-btn-gold:active {
+    transform: translateY(2px);
+    box-shadow:
+      inset 0 3px 0 0 #8a4609,
+      0 -3px 0 0 #0e0b14,
+      0 3px 0 0 #0e0b14,
+      -3px 0 0 0 #0e0b14,
+      3px 0 0 0 #0e0b14,
+      0 3px 0 0 rgba(5, 7, 12, 0.5);
+  }
+
+  /* Compact flat-bordered gold action button for inside panels/headers */
+  .ui-mini-gold {
+    position: relative;
+    background-color: #eb9f17;
+    background-image: linear-gradient(180deg, #ffe261 0%, #eb9f17 64%, #c9750c 100%);
+    color: #1c1004;
+    cursor: pointer;
+    text-shadow: 0 1px 0 rgba(255, 248, 200, 0.72);
+    transition: transform 80ms ease, filter 110ms ease;
+    box-shadow:
+      inset 0 2px 0 0 #fff9cc,
+      inset 0 -2px 0 0 #7a3b06,
+      0 0 0 2px #0e0b14,
+      0 3px 0 0 rgba(5, 7, 12, 0.55);
+  }
+
+  .ui-mini-gold:hover {
+    filter: brightness(1.08);
+  }
+
+  .ui-mini-gold:active {
+    transform: translateY(1px);
+    box-shadow: inset 0 2px 0 0 #7a3b06, 0 0 0 2px #0e0b14;
+  }
+
+  .ui-btn-danger {
+    background-color: #bd284d;
+    background-image: linear-gradient(180deg, #e0466b 0%, #b82348 100%);
+    color: #fff3f6;
+    cursor: pointer;
+    text-shadow: 0 2px 0 #3d0816;
+    box-shadow:
+      inset 0 2px 0 0 #ff9cb4,
+      inset 0 -3px 0 0 #590c20,
+      0 0 0 2px #0e0b14;
+  }
+
+  /* Quick-buy upgrade row inside the Upgrades drawer */
+  .ui-row {
+    position: relative;
+    background-color: #192630;
+    background-image: linear-gradient(180deg, #1f303c 0%, #16222b 100%);
+    cursor: pointer;
+    transition: transform 80ms ease, background-color 100ms ease, box-shadow 100ms ease;
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 240, 194, 0.08),
+      inset 0 -2px 0 0 #0c1319,
+      0 0 0 2px #0e0b14;
+  }
+
+  .ui-row:hover {
+    background-color: #223442;
+    background-image: linear-gradient(180deg, #283d4c 0%, #1b2b36 100%);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 227, 92, 0.45),
+      inset 0 -2px 0 0 #0f1921,
+      0 0 0 2px #c99732;
+  }
+
+  .ui-row:active {
+    transform: translateY(1px);
+  }
+
+  .ui-row-locked {
+    background-color: #121b22;
+    cursor: pointer;
+    transition: background-color 100ms ease;
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.03),
+      0 0 0 2px #0e0b14;
+  }
+
+  .ui-row-locked:hover {
+    background-color: #18242e;
+  }
+
+  /* Embossed tags */
+  .ui-tag-gold {
+    background-color: #ffe047;
+    background-image: linear-gradient(180deg, #fff099 0%, #ffe047 50%, #eb9f17 100%);
+    color: #1c1004;
+    text-shadow: 0 1px 0 rgba(255, 252, 224, 0.72);
+    box-shadow: inset 0 1px 0 0 #fffbe0, inset 0 -2px 0 0 #9e530a, 0 0 0 2px #0e0b14;
+  }
+
+  .ui-tag-emerald {
+    background-color: #63eb7b;
+    background-image: linear-gradient(180deg, #b8ffc4 0%, #63eb7b 52%, #23ab59 100%);
+    color: #0a2415;
+    text-shadow: 0 1px 0 rgba(214, 255, 214, 0.72);
+    box-shadow: inset 0 1px 0 0 #d4ffb2, inset 0 -2px 0 0 #117045, 0 0 0 2px #0e0b14;
+  }
+
+  .ui-tag-muted {
+    background-color: #111920;
+    color: #f097ac;
+    box-shadow: inset 0 1px 0 0 #283640, 0 0 0 2px #0e0b14;
+  }
+
+  .ui-badge-count {
+    background-color: #ffe047;
+    color: #1c1004;
+    box-shadow: inset 0 1px 0 0 #fffbe0, inset 0 -1px 0 0 #9e530a, 0 0 0 1.5px #0e0b14;
+  }
+
+  .ui-badge-zero {
+    background-color: #0f171d;
+    color: #6f8694;
+    box-shadow: inset 0 1px 0 0 #070b0e, 0 0 0 1.5px #263642;
+  }
+
+  /* Subtle diagonal gold sheen */
+  .ui-sheen {
+    overflow: hidden;
+  }
+
+  .ui-sheen::after {
+    content: "";
+    position: absolute;
+    inset: -4px auto -4px -48%;
+    width: 30%;
+    pointer-events: none;
+    background: linear-gradient(
+      105deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 252, 224, 0.48) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    animation: sheenSweep 4s ease-in-out infinite;
+  }
+
+  /* Custom slim pixel scrollbar inside the Upgrades drawer */
+  .ui-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #7d6029 #0b1116;
+  }
+
+  .ui-scroll::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .ui-scroll::-webkit-scrollbar-track {
+    background: #0b1116;
+  }
+
+  .ui-scroll::-webkit-scrollbar-thumb {
+    background: #7d6029;
+    border: 1px solid #0e0b14;
+  }
+
+  .ui-scroll::-webkit-scrollbar-thumb:hover {
+    background: #b88d3a;
+  }
+
+  .pixel-text-shadow-sm {
+    text-shadow: 0 2px 0 #0e0b14;
+  }
+}
+
+@keyframes hudDropIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-22px) scale(0.95);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(3px) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawerSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes sheetSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes toastPop {
+  0% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.92);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+  }
+}
+
+@keyframes titleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes tooltipPopIn {
+  0% {
+    opacity: 0;
+    transform: translateY(5px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sheenSweep {
+  0%, 66% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  74% {
+    opacity: 1;
+  }
+  94% {
+    transform: translateX(600%);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(600%);
+    opacity: 0;
+  }
+}
+
+.animate-hud-in {
+  animation: hudDropIn 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-drawer-in {
+  animation: sheetSlideUp 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (min-width: 640px) {
+  .animate-drawer-in {
+    animation: drawerSlideIn 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+.animate-title-float {
+  animation: titleFloat 3.6s ease-in-out infinite;
+}
+
+.animate-tooltip-in {
+  animation: tooltipPopIn 125ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-toast {
+  animation: toastPop 1.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
